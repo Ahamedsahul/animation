@@ -35,8 +35,8 @@ Step 7: Save and run the application
 ```
 /*
 Program to display animation operation”.
-Developed by: SHREYESHKAR SEKAR
-Registeration Number : 212224220099
+Developed by: AHAMED SAHUL HAMEED M
+Registeration Number : 212224040016
 */
 ```
 MainActivity.java
